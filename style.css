@@ -1,0 +1,44 @@
+/* Существующие стили (если есть) */
+
+body {
+    background-color: rgb(255, 250, 205);
+    text-align: center;
+    position: relative; /* важно для позиционирования картинки */
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Стиль для смещения картинки влево */
+img[src="OIP (1).webp"] {
+    position: absolute;
+    left: 100px;
+    top: 150px;
+    z-index: 1;
+}
+    /* Стиль для смещения картинки влево */
+img[src="OIP.webp"] {
+    position: absolute;
+    left: 100px;
+    top: 500px;
+    z-index: 1;
+}
+/* Стиль для смещения картинки влево */
+img[src="OIP (2).webp"] {
+    position: absolute;
+    right: 800px;
+    top: 350px;
+    z-index: 1;
+}
+/* Альтернативный вариант с классом (если хотите переделать HTML) */
+.shifted-image {
+    position: absolute;
+    left: -200px;
+    top: 150px;
+    z-index: 1;
+}
